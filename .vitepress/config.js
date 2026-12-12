@@ -140,6 +140,8 @@ export default defineConfig({
             { text: 'Introduction', link: '/guide/getting-started/azonpress-introduction' },
             { text: 'Installation & Activation', link: '/guide/getting-started/how-to-install-activate-and-update-the-azonpress' },
             { text: 'Dashboard Overview', link: '/guide/getting-started/dashboard-of-azonpress' },
+            { text: 'Gutenberg Blocks', link: '/guide/getting-started/how-to-use-azonpress-with-gutenberg-blocks' },
+            { text: 'Add Tables to Posts', link: '/guide/getting-started/embed-amazon-custom-product-tables-into-posts-pages' },
             { text: 'AzonPress Glossary', link: '/guide/getting-started/azonpress-glossary' }
           ]
         },
@@ -185,7 +187,8 @@ export default defineConfig({
           items: [
             { text: 'Dashboard', link: '/guide/custom-product/custom-products-and-its-dashboard' },
             { text: 'Add Single Product', link: '/guide/custom-product/how-to-add-a-single-custom-product' },
-            { text: 'Add Multiple Products', link: '/guide/custom-product/how-to-add-multiple-custom-products' }
+            { text: 'Add Multiple Products', link: '/guide/custom-product/how-to-add-multiple-custom-products' },
+            { text: 'Template Settings', link: '/guide/custom-product/settings-for-custom-products-template-customization' }
           ]
         },
         {

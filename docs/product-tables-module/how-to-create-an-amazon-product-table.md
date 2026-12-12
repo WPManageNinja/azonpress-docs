@@ -54,6 +54,8 @@ Here is a preview of what your table will look like in the front end.
 
 ![Preview of Product table](/docs/public/images/product-tables-module/how-to-create-a-product-table/preview-of-product-table.webp)
 
+To show the table in a post or page, read [Add Product Tables to Posts and Pages](/guide/getting-started/embed-amazon-custom-product-tables-into-posts-pages).
+
 This is how you can create a product table efficiently using AzonPress!
 
 ---

@@ -63,4 +63,6 @@ Here is a preview of what your table will look like in the front end.
 
 ![Preview of Comparison table](/docs/public/images/amazon-comparison-tables/how-to-create-an-amazon-comparison-table/preview-of-comparison-table.webp)
 
+To show the table in a post or page, read [Add Product Tables to Posts and Pages](/guide/getting-started/embed-amazon-custom-product-tables-into-posts-pages).
+
 This is how you can create a comparison table efficiently using AzonPress!

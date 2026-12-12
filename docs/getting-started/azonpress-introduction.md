@@ -44,7 +44,7 @@ AzonPress supports both:
 * **Gutenberg** (Block Editor).
 * **Classic Editor**.
 
-You can insert products and tables using blocks or buttons, just like adding images or text.
+You can insert products and tables using blocks or buttons, just like adding images or text. To learn about each block, read [How to Use AzonPress with Gutenberg Blocks](/guide/getting-started/how-to-use-azonpress-with-gutenberg-blocks).
 
 <div class="video-frame">
   <iframe
