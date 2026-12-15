@@ -103,6 +103,8 @@ This block shows a title, a description, and a button. Like the single product b
 
 Set the button text and link under **Button Settings** in the right sidebar.
 
+![Screenshot of the Azp Call To Action block with Button Settings open](/docs/public/images/getting-started/how-to-use-azonpress-with-gutenberg-blocks/azp-call-to-action-block.webp)
+
 ## Azp Notice and Azp Notification
 
 Use **Azp Notice** for a message with a title, for example a note about a price change. Use **Azp Notification** for a short message without a title.
@@ -111,11 +113,15 @@ Click the text in the block to change it. The right sidebar has the border, alig
 
 ![Azp Notice block and its settings](/docs/public/images/getting-started/how-to-use-azonpress-with-gutenberg-blocks/azp-notice-block.webp)
 
+**Azp Notification** has the same kind of settings, but no title:
+
+![Screenshot of the Azp Notification block and its settings](/docs/public/images/getting-started/how-to-use-azonpress-with-gutenberg-blocks/azp-notification-block.webp)
+
 ## Azp Button
 
 This block shows one button. Open **Button Settings** in the right sidebar to set the **Button Text**, **Button URL**, **Open in new tab**, **Button Rel**, and **Button Size**. The default text is **Buy Now**.
 
-![Azp Button block and its settings](/docs/public/images/getting-started/how-to-use-azonpress-with-gutenberg-blocks/azp-button.webp)
+![Screenshot of the Azp Button block with Button Settings open](/docs/public/images/getting-started/how-to-use-azonpress-with-gutenberg-blocks/azp-button.webp)
 
 ## Azp Star Rating
 
@@ -123,6 +129,6 @@ Click a star in the block to set the rating. Click the same star again to make i
 
 In the right sidebar, change the **Star Number**, **Star Size**, **Star Spacing**, and **Star Alignment** under **Rating Settings**, and the **Star Color** under **Colors**.
 
-![Azp Star Rating block and its settings](/docs/public/images/getting-started/how-to-use-azonpress-with-gutenberg-blocks/azp-star-rating.webp)
+![Screenshot of the Azp Star Rating block with Rating Settings open](/docs/public/images/getting-started/how-to-use-azonpress-with-gutenberg-blocks/azp-star-rating.webp)
 
 To show a saved table or a custom product with a shortcode, read [Add Product Tables to Posts and Pages](/guide/getting-started/embed-amazon-custom-product-tables-into-posts-pages).

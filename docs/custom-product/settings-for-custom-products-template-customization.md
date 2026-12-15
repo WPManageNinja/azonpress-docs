@@ -41,11 +41,17 @@ For each color, click one of the four ready-made colors or open the color picker
 * **Add Additional Rel Attribute Tags:** Type more `rel` values for the product links, for example `sponsored`. Separate two or more values with a space or a comma.
 * **Add Link Query Params:** Add a name and a value that AzonPress puts at the end of the product link, for example `utm_source` and `azonpress`. Click the **Plus** button to add another pair.
 
+![Screenshot of the link settings in the Settings panel](/docs/public/images/custom-product/settings-for-custom-products-template-customization/link-settings.webp)
+
 > **Note**, query params you add here replace the global params for that domain. If you leave these fields empty, AzonPress uses the params from [Affiliate Link Configuration](/guide/miscellaneous/affiliate-link-configuration).
 
 ## Button Settings for Multiple Custom Products
 
-Open a multiple custom product the same way, with its **Pencil Icon**. The **Settings** panel has the same options, and **Button Settings** at the end.
+Open a multiple custom product the same way, with its **Pencil Icon**.
+
+![Screenshot of the pencil icon of multiple custom products in the Custom Products list](/docs/public/images/custom-product/settings-for-custom-products-template-customization/open-desired-multiple-custom-products.webp)
+
+The **Settings** panel has the same options, and **Button Settings** at the end.
 
 * **Enable Button:** Turn this off to hide the button on every product card.
 * To change the button text, type your own text in the field below the switch. The default is **Buy Now**.

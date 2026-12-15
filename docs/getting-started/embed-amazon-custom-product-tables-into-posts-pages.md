@@ -42,6 +42,9 @@ Go to **Custom Products** from the **WordPress Sidebar** or **AzonPress Navbar**
 
 1. Open the post or page in the **WordPress editor**.
 2. Click the **Plus (+) icon** and add the **Shortcode** block. In the **Classic Editor**, paste the shortcode into the text.
+
+   ![Screenshot of the Shortcode block in the block search](/docs/public/images/getting-started/embed-amazon-custom-product-tables-into-posts-pages/add-shortcode-block.webp)
+
 3. Paste your shortcode into the block.
 4. Click **Publish**, or **Update** if the post is already live.
 
@@ -57,7 +60,11 @@ And here are multiple custom products on the front end:
 
 ## Use a Block Instead
 
-In the block editor, you can add product tables and comparison tables without a shortcode. Add the **Azonpress Amazon Block**, open the **Product Tables** or **Comparisons Tables** tab, and select your table. To learn about all the blocks, read [Use AzonPress with Gutenberg Blocks](/guide/getting-started/how-to-use-azonpress-with-gutenberg-blocks).
+In the block editor, you can add product tables and comparison tables without a shortcode. Add the **Azonpress Amazon Block**, open the **Product Tables** or **Comparisons Tables** tab, and select your table.
+
+![Screenshot of the Product Tables tab with the Select a table dropdown](/docs/public/images/getting-started/how-to-use-azonpress-with-gutenberg-blocks/product-tables-under-azonpress-amazon-blocks.png.webp)
+
+To learn about all the blocks, read [Use AzonPress with Gutenberg Blocks](/guide/getting-started/how-to-use-azonpress-with-gutenberg-blocks).
 
 To show a reusable list of products, read [Product Collections](/guide/available-products-templates/product-collections).
 
